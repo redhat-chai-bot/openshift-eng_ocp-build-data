@@ -43,3 +43,8 @@ payload_name: tests
 owners:
 - aos-master@redhat.com
 - openshift-technical-release-staff@redhat.com
+okd:
+  konflux:
+    vm_override:
+      x86_64: linux-d160-c4xlarge/amd64
+      aarch64: linux-d160-c4xlarge/arm64
