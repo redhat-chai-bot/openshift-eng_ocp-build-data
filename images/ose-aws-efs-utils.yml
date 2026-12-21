@@ -47,4 +47,4 @@ okd:
       modifications:
       - action: replace
         match: "RUN /src/install-python-deps-ocp.sh"
-        replacement: "RUN sed -i 's/ python3-wheel//' /src/install-python-deps-ocp.sh && sed -i '/yum clean all/i python3 -m pip install wheel' /src/install-python-deps-ocp.sh && /src/install-python-deps-ocp.sh"
+        replacement: "RUN sed -i 's/python3.11/python3/g' /src/install-python-deps-ocp.sh && sed -i '/alternatives --install/d' /src/install-python-deps-ocp.sh && sed -i 's/ python3-wheel//' /src/install-python-deps-ocp.sh && sed -i '/yum clean all/i python3 -m pip install wheel' /src/install-python-deps-ocp.sh && /src/install-python-deps-ocp.sh"
